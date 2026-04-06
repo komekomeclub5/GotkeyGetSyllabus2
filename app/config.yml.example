@@ -1,14 +1,16 @@
+year: 2026
+
 timetable:
-  import_path: "files/2023_kouki_jikanwari_kensaku.xlsx"
-  export_path: "files/2023_kouki_jikanwari_kensaku.json"
-  skip_rows: 2
+  import_path: "files/2026_timetable.xlsx"
+  export_path: "files/2026_timetable.json"
+  skip_rows: 1
   column_names:
-    - "affiliation"
-    - "course_classification"
-    - "day_of_week"
-    - "period"
+    - "course_code"
+    - "semester"
     - "course_title"
     - "teaching_staff"
+    - "day_of_week"
+    - "period"
     - "classroom"
   use_cols:
     - "A"
@@ -20,6 +22,12 @@ timetable:
     - "G"
 
 syllabus:
-  import_path: "files/com_humanculture2023.pdf"
-  export_path: "tmp/out/com_humanculture2023_test_0324_2.json"
-  text_bbox_setting: "bbox_fixed.csv"
+  urls:
+    - "https://www2.okiu.ac.jp/syllabus/2026/8002_.html"
+  export_path: "files/2026_syllabus.json"
+
+# PDF時間割表からExcelを生成する場合に設定
+# input_pdfs が空の場合はスキップされる
+pdf_conversion:
+  input_pdfs: []
+  output_xlsx: "files/2026_timetable.xlsx"

@@ -7,3 +7,4 @@ pyyaml
 requests
 beautifulsoup4
 tqdm
+pdfplumber

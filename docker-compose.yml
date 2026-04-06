@@ -5,7 +5,7 @@ services:
         dockerfile: Dockerfile
       container_name: PYTHON
       # volumes:
-      #   - ./app/files:/files
+        # - ./app/files:/files
       volumes:
         - ./app:/app
       tty: true
